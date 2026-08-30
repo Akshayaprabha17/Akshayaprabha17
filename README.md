@@ -6,6 +6,6 @@ goofy ideas in, working products out — that's the whole pipeline 🔧
 
 not a superhero, just someone who really likes solving problems at 2am ☕
 
-code . conquer . commit
+create . conquer . commit
 
 "With great power comes great responsibility" — I try to build like it.
