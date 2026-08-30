@@ -1,12 +1,4 @@
-- 👋 Hi, I’m Akshayaprabha;
-- 👀 I’m interested in learning new things;
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-<!---
-Akshayaprabha17/Akshayaprabha17 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Hey, I'm Akshayaprabha 👋
+I like building things that stick — even when they start out a little goofy.
+create . conquest . admit
+"With great power comes great responsibility" — I try to build like it.
